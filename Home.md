@@ -1,6 +1,6 @@
 # 선잘알 Cloud Wiki
 
-<img width="600" height="600" alt="선잘알로고" src="https://github.com/user-attachments/assets/f9030415-0cce-4d4f-b7c4-191f557e5c20" />
+<img width="400" height="400" alt="선잘알로고" src="https://github.com/user-attachments/assets/f9030415-0cce-4d4f-b7c4-191f557e5c20" />
 
 > **선물을 더 쉽게, 마음을 더 가깝게.**<br>
 > 상대의 취향을 몰라 선물 선택이 어려운 사람을 위한 선물 탐색 서비스입니다.

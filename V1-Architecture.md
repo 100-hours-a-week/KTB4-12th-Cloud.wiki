@@ -24,7 +24,7 @@ Host Nginx는 Docker Container가 아니라 EC2에 `systemd` 서비스로 설치
 
 ## 단일 Host 구조의 의미
 
-- 장점: 구조가 단순하고 비용과 운영 난이도가 낮습니다.
-- 한계: EC2 하나가 멈추면 Web, API와 DB가 함께 영향을 받습니다.
-- 자원 경쟁: Backend와 MySQL이 같은 CPU·Memory를 사용합니다.
-- V1 Stress에서 이 공유 CPU 경쟁이 실제 첫 병목으로 관측됐습니다.
+- 장점: 구조가 단순하고 비용과 운영 난이도가 낮음
+- 한계: EC2 하나가 멈추면 Web, API와 DB가 함께 영향을 받음
+- 자원 경쟁: Backend와 MySQL이 같은 CPU·Memory를 사용함
+- V1 Stress에서 이 공유 CPU 경쟁이 실제 첫 병목으로 관측됨
